@@ -1,0 +1,4 @@
+#!/bin/zsh
+for file in *.flac; do 
+	ffmpeg -i $file -q:a 0 ${file:r}.mp3
+done
